@@ -1,7 +1,7 @@
 {
   "page": "appli",
   "titre": "Carnet de câblage mini",
-  "misAJour": "2026-12-18T18:59:06.318Z",
+  "misAJour": "2026-12-18T19:24:44.311Z",
   "applis": [
     {
       "id": "carnet-de-cablage-mini",
@@ -20,9 +20,17 @@
           "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-android.apk",
           "taille": 1339162
         },
+        "mac": {
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-mac.dmg",
+          "taille": 228811940
+        },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-notice.pdf",
           "taille": 2911505
+        },
+        "iphone": {
+          "url": "carnet-de-cablage-mini.mobileconfig",
+          "taille": 50067
         }
       }
     }

@@ -1,27 +1,27 @@
 {
   "page": "appli",
   "titre": "Carnet de câblage mini",
-  "misAJour": "2026-12-18T13:20:04.006Z",
+  "misAJour": "2026-12-18T18:19:29.258Z",
   "applis": [
     {
       "id": "carnet-de-cablage-mini",
       "nom": "Carnet de câblage mini",
-      "version": "V1",
-      "date": "17/12/2026",
+      "version": "V2",
+      "date": "18/12/2026",
       "description": "19 montages électriques à voir, câbler et imprimer : allumages, prises, circuits spécialisés, VMC, chauffe-eau.",
-      "nouveautes": "",
+      "nouveautes": "Téléphone Android : l'écran tourne (debout ou couché), affichage adapté aux petits écrans, zoom à deux doigts sur le dessin. Nouvelle page de garde du carnet (maison en coupe).",
       "logo": "logo.svg",
       "fichiers": {
         "windows": {
-          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v1/carnet-de-cablage-mini-v1-windows.exe",
-          "taille": 102512212
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-windows.exe",
+          "taille": 102513338
         },
         "android": {
-          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v1/carnet-de-cablage-mini-v1-android.apk",
-          "taille": 1337474
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-android.apk",
+          "taille": 1339162
         },
         "notice": {
-          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v1/carnet-de-cablage-mini-v1-notice.pdf",
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v2/carnet-de-cablage-mini-v2-notice.pdf",
           "taille": 2911505
         }
       }

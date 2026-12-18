@@ -1,0 +1,34 @@
+{
+  "page": "appli",
+  "titre": "Carnet de câblage mini",
+  "misAJour": "2026-12-18T12:15:22.817Z",
+  "applis": [
+    {
+      "id": "carnet-de-cablage-mini",
+      "nom": "Carnet de câblage mini",
+      "version": "V1",
+      "date": "17/12/2026",
+      "description": "19 montages électriques à voir, câbler et imprimer : allumages, prises, circuits spécialisés, VMC, chauffe-eau.",
+      "nouveautes": "",
+      "logo": "logo.svg",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v1/carnet-de-cablage-mini-v1-windows.exe",
+          "taille": 102512212
+        },
+        "android": {
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v1/carnet-de-cablage-mini-v1-android.apk",
+          "taille": 1337474
+        },
+        "html": {
+          "url": "app/",
+          "taille": 681239
+        },
+        "notice": {
+          "url": "https://github.com/jeromeolivierrousseau/carnet-de-cablage-mini/releases/download/v1/carnet-de-cablage-mini-v1-notice.pdf",
+          "taille": 2911505
+        }
+      }
+    }
+  ]
+}

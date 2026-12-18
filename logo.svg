@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="#ffffff"/><rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#d9e9eb" stroke-width="14"/>
+  <g stroke="#f2910d" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 72C228 52 192 48 160 54V162C192 156 228 160 256 180C284 160 320 156 352 162V54C320 48 284 52 256 72Z" fill="#fff4e2"/><path d="M256 72V180"/>
+    <path d="M160 108H128C108 108 112 138 92 138H80M352 108H384C404 108 400 78 420 78H432"/>
+  </g>
+  <path d="M268 72L222 126H250L240 170L290 110H260Z" fill="#f2910d" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+  <text x="256" y="292" text-anchor="middle" font-family="'Bahnschrift SemiBold Condensed','Bahnschrift','Arial Narrow',Arial,sans-serif" font-weight="bold" font-size="118" fill="#2f5fb3" textLength="352" lengthAdjust="spacingAndGlyphs">Carnet</text>
+  <text x="60" y="354" font-family="'Bahnschrift SemiBold Condensed','Bahnschrift','Arial Narrow',Arial,sans-serif" font-weight="bold" font-size="62" fill="#2f5fb3" textLength="248" lengthAdjust="spacingAndGlyphs">de câblage</text>
+  <text x="350" y="420" text-anchor="middle" font-family="'Segoe Script','Brush Script MT',cursive" font-weight="bold" font-size="92" fill="#006978" transform="rotate(-8 350 410)">mini</text>
+  <g transform="translate(116,452)"><rect width="40" height="16" rx="4" fill="#e11d1d"/><rect x="48" width="40" height="16" rx="4" fill="#1d4ed8"/><rect x="96" width="40" height="16" rx="4" fill="#1f9d3a"/><rect x="144" width="40" height="16" rx="4" fill="#f2910d"/><rect x="192" width="40" height="16" rx="4" fill="#8b2fd6"/><rect x="240" width="40" height="16" rx="4" fill="#ec4899"/></g>
+</svg>
